@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bx7ti8r5knycy"]
+
+[ext_resource type="Script" uid="uid://b82xj4qlnwk48" path="res://addons/xbox_manager/Overlay/debug_cell.gd" id="1_ex1yd"]
+
+[node name="DebugCell" type="HBoxContainer" unique_id=985250505]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ex1yd")
+
+[node name="Title" type="Label" parent="." unique_id=1652352298]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "title:"
+
+[node name="Value" type="Label" parent="." unique_id=943629737]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "debug_target"

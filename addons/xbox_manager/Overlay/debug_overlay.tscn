@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c3lodyxn6bi03"]
+
+[ext_resource type="Script" uid="uid://4rhxi3wp4g0v" path="res://addons/xbox_manager/Overlay/debug_overlay.gd" id="1_pl0fd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pl0fd"]
+bg_color = Color(0, 0, 0, 0.5019608)
+
+[node name="DebugOverlay" type="PanelContainer" unique_id=1345593931]
+top_level = true
+custom_minimum_size = Vector2(128, 256)
+offset_right = 80.0
+offset_bottom = 128.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pl0fd")
+script = ExtResource("1_pl0fd")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=818534478]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1775247435]
+layout_mode = 2
